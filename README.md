@@ -19,7 +19,7 @@ A single-file Christmas tree rendered with vanilla Canvas 2D — no framework, n
 ## 快速开始
 
 ```bash
-git clone https://github.com/<your-name>/canvas-christmas-tree.git
+git clone https://github.com/ttkx377339/canvas-christmas-tree.git
 cd canvas-christmas-tree
 ```
 
@@ -64,6 +64,14 @@ python3 -m http.server 8080
 - 音乐使用网易云外链播放器，链接失效时自动切内置合成伴奏
 - 极光底图为静态图，不随视角变化
 
+## 版权与致谢
+
+- **代码**：© 2026 ttkx377339，以 [MIT](LICENSE) 协议开源，可自由使用、修改、分发，保留版权声明即可
+- **音乐**：《Last Christmas》词曲与录音版权归 Wham! 及相应版权方所有。本仓库**不包含任何音频文件**，只通过网易云音乐官方外链播放器引用，仅供个人学习与演示；如需商用请自行取得授权。外链失效时自动切换到内置 WebAudio 合成伴奏（原创，随本仓库以 MIT 授权）
+- **字体**：Cormorant Garamond / Great Vibes / Parisienne / Noto Serif SC，经 Google Fonts 加载，遵循 SIL Open Font License
+- **背景图**：`assets/aurora.jpg`、`assets/aurora2.jpg` 为项目自带背景素材，商用前请替换为你自己拥有版权的图片
+- **无第三方运行时依赖**：手势识别为本地像素差分与质心追踪，不含任何预训练模型，摄像头画面不出本机
+
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) © 2026 ttkx377339
