@@ -4,6 +4,8 @@
 
 A single-file Christmas tree rendered with vanilla Canvas 2D — no framework, no build step, no dependencies.
 
+7🔗 **在线体验**：https://ttkx377339.github.io/canvas-christmas-tree/
+
 ![preview](assets/preview.png)
 
 ## 特性
